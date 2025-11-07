@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tentang Kami — Coffee Haven</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style> body { font-family: 'Poppins', sans-serif; } </style>
+</head>
+<body class="bg-amber-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-amber-950 text-white fixed w-full z-50 px-6 py-4 flex items-center justify-between shadow">
+    <a href="index.html" class="text-2xl font-bold">☕ Coffee Haven</a>
+    <nav class="hidden md:flex space-x-6 text-lg font-medium">
+      <a href="index.html" class="hover:text-amber-400">Home</a>
+      <a href="about.html" class="hover:text-amber-400">About</a>
+      <a href="menu.html" class="hover:text-amber-400">Menu</a>
+      <a href="contact.html" class="hover:text-amber-400">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="pt-24 pb-20 bg-cover bg-center text-white text-center" style="background-image:url('https://images.unsplash.com/photo-1523978591478-c753949ff840?auto=format&fit=crop&w=2000&q=80');">
+    <div class="bg-black bg-opacity-60 py-32">
+      <h1 class="text-5xl font-bold mb-4" data-aos="fade-up">Tentang Coffee Haven</h1>
+      <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">Kami percaya kopi adalah seni, budaya, dan pengalaman yang menghubungkan orang-orang.</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="py-20 container mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+    <div data-aos="fade-right">
+      <h2 class="text-3xl font-bold text-amber-900 mb-4">Perjalanan Kami</h2>
+      <p class="text-gray-700 leading-relaxed">
+        Coffee Haven lahir dari cinta kami terhadap kopi dan komunitas.
+        Dimulai dari kedai kecil di Bandung pada tahun 2018, kini kami berkembang menjadi tempat favorit pecinta kopi.
+        Kami menghadirkan pengalaman berbeda melalui rasa autentik, pelayanan ramah, dan atmosfer yang hangat.
+      </p>
+      <p class="mt-4 text-gray-700">Kami percaya bahwa setiap cangkir kopi memiliki cerita — dan kami ingin menjadi bagian dari cerita Anda.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80" class="rounded-2xl shadow-lg" data-aos="fade-left">
+  </section>
+
+  <!-- Team -->
+  <section class="py-20 bg-white text-center">
+    <h2 class="text-3xl font-bold text-amber-900 mb-10" data-aos="fade-up">Tim Kami</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-10 container mx-auto px-6">
+      <div class="bg-amber-50 p-6 rounded-2xl shadow hover:shadow-xl transition" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=400&q=80" class="rounded-full w-32 h-32 mx-auto mb-4 object-cover">
+        <h4 class="text-xl font-semibold">Rina Kusuma</h4>
+        <p class="text-gray-600">Founder & Barista Head</p>
+      </div>
+      <div class="bg-amber-50 p-6 rounded-2xl shadow hover:shadow-xl transition" data-aos="zoom-in" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=80" class="rounded-full w-32 h-32 mx-auto mb-4 object-cover">
+        <h4 class="text-xl font-semibold">Dina Marlina</h4>
+        <p class="text-gray-600">Marketing Manager</p>
+      </div>
+      <div class="bg-amber-50 p-6 rounded-2xl shadow hover:shadow-xl transition" data-aos="zoom-in" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=400&q=80" class="rounded-full w-32 h-32 mx-auto mb-4 object-cover">
+        <h4 class="text-xl font-semibold">Andre Saputra</h4>
+        <p class="text-gray-600">Creative Designer</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-amber-950 text-white text-center py-6">
+    <p>&copy; 2025 Coffee Haven. Semua hak cipta dilindungi.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

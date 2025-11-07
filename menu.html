@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu — Coffee Haven</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    .active-filter { background-color: #92400e; color: white; }
+  </style>
+</head>
+<body class="bg-amber-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-amber-950 text-white fixed w-full z-50 px-6 py-4 flex items-center justify-between shadow-lg">
+    <a href="index.html" class="text-2xl font-bold">☕ Coffee Haven</a>
+    <nav class="hidden md:flex space-x-6 text-lg font-medium">
+      <a href="index.html" class="hover:text-amber-400">Home</a>
+      <a href="about.html" class="hover:text-amber-400">About</a>
+      <a href="menu.html" class="hover:text-amber-400">Menu</a>
+      <a href="contact.html" class="hover:text-amber-400">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="pt-28 pb-20 bg-cover bg-center text-white text-center" style="background-image:url('https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=2000&q=80');">
+    <div class="bg-black bg-opacity-60 py-32">
+      <h1 class="text-5xl font-bold mb-4" data-aos="fade-up">Menu Coffee Haven</h1>
+      <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+        Dari espresso klasik hingga latte modern, kami punya semua yang Anda sukai.
+      </p>
+    </div>
+  </section>
+
+  <!-- Filter -->
+  <div class="container mx-auto px-6 py-10 text-center">
+    <div class="inline-flex flex-wrap justify-center gap-4 mb-10">
+      <button class="px-6 py-2 rounded-full bg-amber-200 hover:bg-amber-400 transition active-filter">All</button>
+      <button class="px-6 py-2 rounded-full bg-amber-100 hover:bg-amber-300 transition">Coffee</button>
+      <button class="px-6 py-2 rounded-full bg-amber-100 hover:bg-amber-300 transition">Chocolate</button>
+      <button class="px-6 py-2 rounded-full bg-amber-100 hover:bg-amber-300 transition">Tea</button>
+      <button class="px-6 py-2 rounded-full bg-amber-100 hover:bg-amber-300 transition">Sweets</button>
+    </div>
+
+    <!-- Menu Cards -->
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+      <!-- Card -->
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" class="w-full h-52 object-cover">
+        <div class="p-5 text-left">
+          <h3 class="text-xl font-semibold mb-1">Espresso</h3>
+          <p class="text-gray-600 text-sm mb-3">Kopi hitam pekat khas Italia.</p>
+          <p class="text-amber-700 font-bold text-lg">Rp25.000</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition" data-aos="zoom-in" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" class="w-full h-52 object-cover">
+        <div class="p-5 text-left">
+          <h3 class="text-xl font-semibold mb-1">Cappuccino</h3>
+          <p class="text-gray-600 text-sm mb-3">Espresso dengan susu dan buih lembut.</p>
+          <p class="text-amber-700 font-bold text-lg">Rp30.000</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition" data-aos="zoom-in" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" class="w-full h-52 object-cover">
+        <div class="p-5 text-left">
+          <h3 class="text-xl font-semibold mb-1">Mocha Latte</h3>
+          <p class="text-gray-600 text-sm mb-3">Kombinasi kopi dan cokelat yang manis.</p>
+          <p class="text-amber-700 font-bold text-lg">Rp35.000</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition" data-aos="zoom-in" data-aos-delay="300">
+        <img src="https://images.unsplash.com/photo-1565958011705-44e211f0c38e?auto=format&fit=crop&w=800&q=80" class="w-full h-52 object-cover">
+        <div class="p-5 text-left">
+          <h3 class="text-xl font-semibold mb-1">Matcha Tea</h3>
+          <p class="text-gray-600 text-sm mb-3">Teh hijau Jepang dengan aroma lembut.</p>
+          <p class="text-amber-700 font-bold text-lg">Rp28.000</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-amber-950 text-white text-center py-6 mt-10">
+    <p>&copy; 2025 Coffee Haven. Semua hak cipta dilindungi.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

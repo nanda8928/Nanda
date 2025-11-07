@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coffee Haven — Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <style>
+    body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+    .navbar-scrolled { background-color: rgba(39, 26, 14, 0.95); backdrop-filter: blur(8px); transition: background-color 0.4s; }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+
+  <!-- Navbar -->
+  <header id="navbar" class="fixed w-full z-50 px-6 py-4 flex items-center justify-between text-white transition-all duration-500">
+    <a href="index.html" class="text-2xl font-bold tracking-wide">☕ Coffee Haven</a>
+    <nav class="hidden md:flex space-x-6 text-lg font-medium">
+      <a href="index.html" class="hover:text-amber-400">Home</a>
+      <a href="about.html" class="hover:text-amber-400">About</a>
+      <a href="menu.html" class="hover:text-amber-400">Menu</a>
+      <a href="contact.html" class="hover:text-amber-400">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="h-screen bg-center bg-cover flex items-center justify-center text-center text-white" style="background-image:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=2000&q=80');">
+    <div class="bg-black bg-opacity-60 p-8 rounded-xl" data-aos="zoom-in">
+      <h1 class="text-5xl md:text-6xl font-bold mb-4">Temukan Surga Kopi di Setiap Tegukan</h1>
+      <p class="text-lg md:text-xl mb-6">Rasakan aroma, cita rasa, dan kehangatan di Coffee Haven</p>
+      <a href="menu.html" class="bg-amber-600 hover:bg-amber-700 px-8 py-3 rounded-full text-white text-lg font-semibold transition">Lihat Menu</a>
+    </div>
+  </section>
+
+  <!-- Highlight -->
+  <section class="py-24 bg-gradient-to-b from-amber-50 to-white text-center">
+    <h2 class="text-3xl font-bold text-amber-900 mb-8" data-aos="fade-up">Kenapa Memilih Kami?</h2>
+    <div class="grid md:grid-cols-3 gap-10 container mx-auto px-6">
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" class="w-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2">Kopi Pilihan</h3>
+        <p class="text-gray-600">Dibuat dari biji kopi terbaik dari pegunungan Indonesia.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://cdn-icons-png.flaticon.com/512/924/924514.png" class="w-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2">Suasana Nyaman</h3>
+        <p class="text-gray-600">Tempat sempurna untuk bersantai, bekerja, atau berbincang santai.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="300">
+        <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png" class="w-20 mx-auto mb-4">
+        <h3 class="text-xl font-semibold mb-2">Barista Profesional</h3>
+        <p class="text-gray-600">Tim barista berpengalaman siap menyajikan rasa sempurna di setiap cangkir.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parallax Section -->
+  <section class="relative bg-fixed bg-center bg-cover h-[400px]" style="background-image:url('https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=2000&q=80');">
+    <div class="absolute inset-0 bg-black bg-opacity-60 flex items-center justify-center">
+      <h2 class="text-4xl md:text-5xl text-white font-bold" data-aos="fade-in">Nikmati Setiap Aroma, Setiap Cerita</h2>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-amber-950 text-white text-center py-6 mt-10">
+    <p>&copy; 2025 Coffee Haven. Semua hak cipta dilindungi.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 80) navbar.classList.add('navbar-scrolled');
+      else navbar.classList.remove('navbar-scrolled');
+    });
+  </script>
+</body>
+</html>
